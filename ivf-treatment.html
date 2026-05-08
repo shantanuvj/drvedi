@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IVF & ICSI Treatment | Advanced Fertility Care | Dr Vedi Shah's IVF</title>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            teal: '#1B4D4E',
+                            tealLight: '#2B7A7C',
+                            gold: '#D4AF37',
+                            goldHover: '#B5952F',
+                            bgOffWhite: '#F9FAFB'
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        html { scroll-behavior: smooth; }
+        .hero-bg {
+            background: linear-gradient(rgba(27, 77, 78, 0.85), rgba(27, 77, 78, 0.85)), url('https://images.unsplash.com/photo-1581594658553-359bc97d28c5?auto=format&fit=crop&q=80&w=2000');
+            background-size: cover;
+            background-position: center;
+        }
+        /* Mobile Menu Transitions */
+        #mobile-menu {
+            transition: transform 0.3s ease-in-out;
+            transform: translateX(100%);
+        }
+        #mobile-menu.open {
+            transform: translateX(0);
+        }
+    </style>
+</head>
+<body class="font-sans text-gray-800 antialiased bg-white overflow-x-hidden">
+
+    <!-- 1. Top Bar / Utility -->
+    <div class="bg-brand-teal text-white text-xs md:text-sm py-2 px-4 border-b border-brand-tealLight hidden md:block">
+        <div class="max-w-7xl mx-auto flex justify-between items-center">
+            <div class="flex items-center space-x-6">
+                <a href="tel:8888888888" class="hover:text-brand-gold transition"><i class="fas fa-phone-alt mr-2"></i> 24/7 Helpline: 8888888888</a>
+                <a href="https://wa.me/9727867662" class="hover:text-green-400 transition"><i class="fab fa-whatsapp mr-2"></i> WhatsApp Us</a>
+            </div>
+            <div class="flex items-center space-x-6">
+                <a href="#international" class="hover:text-brand-gold transition">International Patients</a>
+                <div class="border-l border-brand-tealLight h-4"></div>
+                <div class="group relative cursor-pointer hover:text-brand-gold transition">
+                    <i class="fas fa-globe mr-1"></i> EN <i class="fas fa-chevron-down text-xs ml-1"></i>
+                </div>
+                <div class="border-l border-brand-tealLight h-4"></div>
+                <a href="#portal" class="bg-brand-gold text-brand-teal font-semibold px-4 py-1 rounded-full hover:bg-white transition">Patient Portal</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- 2. Header / Main Navigation -->
+    <header class="bg-white sticky top-0 z-50 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 py-4 flex justify-between items-center">
+            <!-- Logo -->
+            <a href="index.html" class="text-xl md:text-2xl font-serif text-brand-teal font-bold tracking-tight">
+                Dr Vedi Shah's IVF<span class="text-brand-gold">.</span>
+            </a>
+
+            <!-- Desktop Nav -->
+            <nav class="hidden lg:flex space-x-8 font-medium text-sm text-gray-600">
+                <a href="index.html" class="hover:text-brand-teal transition">Home</a>
+                <a href="founder.html" class="hover:text-brand-teal transition">About Us</a>
+                <a href="conditions.html" class="hover:text-brand-teal transition">Conditions</a>
+                
+                <div class="relative group">
+                    <button class="text-brand-teal border-b-2 border-brand-gold pb-1 font-semibold flex items-center focus:outline-none">
+                        Treatments <i class="fas fa-chevron-down text-[10px] ml-1"></i>
+                    </button>
+                    <div class="absolute hidden group-hover:block bg-white shadow-xl mt-2 w-56 rounded-sm border border-gray-100 py-2 z-50">
+                        <a href="ivf-treatment.html" class="block px-4 py-2 text-sm text-brand-gold font-bold bg-brand-bgOffWhite">IVF & ICSI</a>
+                        <a href="donor-programs.html" class="block px-4 py-2 text-sm hover:bg-brand-bgOffWhite hover:text-brand-gold">Donor Programs</a>
+                        <a href="advanced-preservation.html" class="block px-4 py-2 text-sm hover:bg-brand-bgOffWhite hover:text-brand-gold">Advanced Preservation</a>
+                        <a href="laparoscopy.html" class="block px-4 py-2 text-sm hover:bg-brand-bgOffWhite hover:text-brand-gold">Laparoscopy</a>
+                        <a href="pgta-testing.html" class="block px-4 py-2 text-sm hover:bg-brand-bgOffWhite hover:text-brand-gold">PGT-A Testing</a>
+                    </div>
+                </div>
+
+                <a href="success-stories.html" class="hover:text-brand-teal transition">Success Stories</a>
+                <a href="resources.html" class="hover:text-brand-teal transition">Resources</a>
+                <a href="locations.html" class="hover:text-brand-teal transition">Locations</a>
+            </nav>
+
+            <!-- CTA & Mobile Toggle -->
+            <div class="flex items-center">
+                <a href="contact.html" class="hidden md:inline-block bg-brand-teal text-white px-6 py-2.5 rounded-sm hover:bg-brand-tealLight transition shadow-md">Book Consultation</a>
+                <button class="ml-4 lg:hidden text-brand-teal text-2xl focus:outline-none p-2" onclick="toggleMobileMenu()">
+                    <i class="fas fa-bars" id="menu-icon"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Navigation Overlay -->
+    <div id="mobile-menu" class="fixed inset-0 z-[60] bg-brand-teal text-white lg:hidden flex flex-col p-8 overflow-y-auto translate-x-full">
+        <div class="flex justify-between items-center mb-12 border-b border-white/20 pb-4">
+            <span class="text-2xl font-serif font-bold tracking-tight">Menu</span>
+            <button onclick="toggleMobileMenu()" class="text-white text-3xl focus:outline-none p-2">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <nav class="flex flex-col space-y-6 text-xl font-serif">
+            <a href="index.html" class="hover:text-brand-gold transition border-b border-brand-tealLight pb-2">Home</a>
+            <a href="founder.html" class="hover:text-brand-gold transition border-b border-brand-tealLight pb-2">About Us</a>
+            <a href="conditions.html" class="hover:text-brand-gold transition border-b border-brand-tealLight pb-2">Conditions</a>
+            
+            <div class="border-b border-brand-tealLight pb-2">
+                <button onclick="document.getElementById('mobile-treatments-menu').classList.toggle('hidden')" class="w-full flex justify-between items-center text-brand-gold font-bold focus:outline-none">
+                    <span>Treatments</span>
+                    <i class="fas fa-chevron-down text-sm"></i>
+                </button>
+                <div id="mobile-treatments-menu" class="hidden flex-col space-y-4 mt-4 pl-4 text-lg border-l-2 border-brand-tealLight">
+                    <a href="ivf-treatment.html" class="text-brand-gold font-bold">IVF & ICSI</a>
+                    <a href="donor-programs.html" class="hover:text-brand-gold transition">Donor Programs</a>
+                    <a href="advanced-preservation.html" class="hover:text-brand-gold transition">Advanced Preservation</a>
+                    <a href="laparoscopy.html" class="hover:text-brand-gold transition">Laparoscopy</a>
+                    <a href="pgta-testing.html" class="hover:text-brand-gold transition">PGT-A Testing</a>
+                </div>
+            </div>
+
+            <a href="success-stories.html" class="hover:text-brand-gold transition border-b border-brand-tealLight pb-2">Success Stories</a>
+            <a href="resources.html" class="hover:text-brand-gold transition border-b border-brand-tealLight pb-2">Resources</a>
+            <a href="locations.html" class="hover:text-brand-gold transition border-b border-brand-tealLight pb-2">Locations</a>
+        </nav>
+        <div class="mt-auto flex flex-col space-y-4 pt-8">
+            <a href="contact.html" class="block w-full bg-brand-gold text-white text-center py-4 rounded-sm font-bold uppercase tracking-widest text-sm shadow-lg">Book Appointment</a>
+            <a href="tel:8888888888" class="block w-full border border-white text-center py-4 rounded-sm font-bold uppercase tracking-widest text-sm">Call 24/7 Helpline</a>
+        </div>
+    </div>
+
+    <!-- 3. Hero Section -->
+    <section class="hero-bg py-20 md:py-28 text-white text-center">
+        <div class="max-w-4xl mx-auto px-4">
+            <nav class="text-[10px] md:text-xs uppercase tracking-widest text-brand-gold mb-6 font-semibold">
+                <a href="index.html" class="hover:text-white transition">Home</a> <span class="mx-2 text-white/50">/</span> <span class="text-white">Treatments</span> <span class="mx-2 text-white/50">/</span> <span class="text-brand-gold">IVF & ICSI</span>
+            </nav>
+            <h1 class="text-4xl md:text-6xl font-serif mb-6 leading-tight">In Vitro Fertilization (IVF)</h1>
+            <p class="text-lg md:text-xl text-white/90 leading-relaxed max-w-2xl mx-auto italic font-light">
+                Advanced Science. Personalized Care. Your Path to Parenthood.
+            </p>
+        </div>
+    </section>
+
+    <!-- 4. Definition & Self-Identification -->
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="flex flex-col lg:flex-row gap-16 items-start">
+                <!-- What is IVF? -->
+                <div class="w-full lg:w-3/5">
+                    <h2 class="text-3xl font-serif text-brand-teal mb-6">What is IVF & ICSI?</h2>
+                    <p class="text-gray-600 text-lg leading-relaxed mb-6">
+                        In Vitro Fertilization (IVF) is the gold standard of assisted reproductive technology. It involves gently stimulating the ovaries, retrieving mature eggs, and fertilizing them with sperm in a highly controlled laboratory environment. 
+                    </p>
+                    <p class="text-gray-600 text-lg leading-relaxed mb-8">
+                        At our clinic, we perform <strong>ICSI (Intracytoplasmic Sperm Injection)</strong> as a standard procedure for most cycles. This means our expert embryologists select the single best sperm and directly inject it into the egg, drastically improving fertilization rates, especially in cases of male infertility.
+                    </p>
+                    
+                    <div class="bg-brand-bgOffWhite p-8 rounded-sm border-l-4 border-brand-gold">
+                        <h4 class="font-serif text-xl text-brand-teal mb-4">Is IVF Right for You?</h4>
+                        <p class="text-sm text-gray-500 mb-4">IVF is highly effective and generally recommended for couples facing:</p>
+                        <ul class="grid grid-cols-1 md:grid-cols-2 gap-3 text-sm text-gray-700">
+                            <li class="flex items-center"><i class="fas fa-check text-brand-gold mr-3"></i> Blocked Fallopian Tubes</li>
+                            <li class="flex items-center"><i class="fas fa-check text-brand-gold mr-3"></i> Severe Male Factor Infertility</li>
+                            <li class="flex items-center"><i class="fas fa-check text-brand-gold mr-3"></i> Endometriosis</li>
+                            <li class="flex items-center"><i class="fas fa-check text-brand-gold mr-3"></i> Advanced Maternal Age</li>
+                            <li class="flex items-center"><i class="fas fa-check text-brand-gold mr-3"></i> Unexplained Infertility</li>
+                            <li class="flex items-center"><i class="fas fa-check text-brand-gold mr-3"></i> Multiple Failed IUI Cycles</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Custom Illustration/Sidebar -->
+                <div class="w-full lg:w-2/5">
+                    <!-- Clean SVG Illustration instead of stock photo -->
+                    <div class="bg-brand-tealLight/10 p-12 rounded-sm border border-brand-tealLight/20 flex flex-col items-center justify-center text-center">
+                        <svg viewBox="0 0 200 200" class="w-48 h-48 mb-8" xmlns="http://www.w3.org/2000/svg">
+                            <!-- Cell/Egg -->
+                            <circle cx="100" cy="100" r="60" fill="none" stroke="#1B4D4E" stroke-width="4" stroke-dasharray="10 5"/>
+                            <circle cx="100" cy="100" r="50" fill="#2B7A7C" opacity="0.1"/>
+                            <circle cx="100" cy="100" r="15" fill="#D4AF37"/>
+                            <!-- Pipette (ICSI) -->
+                            <path d="M10 100 L60 100" stroke="#1B4D4E" stroke-width="6" stroke-linecap="round"/>
+                            <path d="M60 97 L80 100 L60 103 Z" fill="#1B4D4E"/>
+                        </svg>
+                        <h4 class="font-bold text-brand-teal uppercase tracking-widest text-sm mb-2">Precision ICSI</h4>
+                        <p class="text-xs text-gray-500 leading-relaxed italic">Visualizing the delicate process of Intracytoplasmic Sperm Injection, performed under high-magnification microscopes.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. The Step-by-Step Journey -->
+    <section class="py-20 bg-brand-bgOffWhite">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-serif text-brand-teal mb-4">The IVF Journey Step-by-Step</h2>
+                <p class="text-gray-500 max-w-2xl mx-auto">We believe in complete transparency. Here is exactly what you can expect during your IVF cycle with Dr. Vedi Shah.</p>
+            </div>
+
+            <div class="relative">
+                <!-- Vertical Line (Desktop only) -->
+                <div class="hidden md:block absolute left-1/2 top-0 bottom-0 w-0.5 bg-brand-gold/30 -translate-x-1/2"></div>
+
+                <div class="space-y-12 relative z-10">
+                    <!-- Step 1 -->
+                    <div class="flex flex-col md:flex-row items-center justify-between">
+                        <div class="md:w-5/12 text-center md:text-right mb-4 md:mb-0">
+                            <h3 class="text-xl font-serif text-brand-teal mb-2">1. Ovarian Stimulation</h3>
+                            <p class="text-sm text-gray-500 leading-relaxed">Personalized hormone medications are prescribed to gently encourage your ovaries to produce multiple mature eggs, rather than the usual single egg.</p>
+                        </div>
+                        <div class="w-12 h-12 bg-brand-gold text-white rounded-full flex items-center justify-center font-bold text-xl shadow-lg relative z-10 my-4 md:my-0 mx-auto">1</div>
+                        <div class="md:w-5/12 hidden md:block"></div>
+                    </div>
+
+                    <!-- Step 2 -->
+                    <div class="flex flex-col md:flex-row items-center justify-between">
+                        <div class="md:w-5/12 hidden md:block"></div>
+                        <div class="w-12 h-12 bg-brand-teal text-white rounded-full flex items-center justify-center font-bold text-xl shadow-lg relative z-10 my-4 md:my-0 mx-auto">2</div>
+                        <div class="md:w-5/12 text-center md:text-left mt-4 md:mt-0">
+                            <h3 class="text-xl font-serif text-brand-teal mb-2">2. Egg Retrieval</h3>
+                            <p class="text-sm text-gray-500 leading-relaxed">A minor, 15-minute day-care procedure performed under light sedation. You will feel no pain as Dr. Shah carefully extracts the eggs guided by ultrasound.</p>
+                        </div>
+                    </div>
+
+                    <!-- Step 3 -->
+                    <div class="flex flex-col md:flex-row items-center justify-between">
+                        <div class="md:w-5/12 text-center md:text-right mb-4 md:mb-0">
+                            <h3 class="text-xl font-serif text-brand-teal mb-2">3. ICSI Fertilization</h3>
+                            <p class="text-sm text-gray-500 leading-relaxed">In our pristine Class 100 Lab, our embryologists select the healthiest sperm and inject it directly into each mature egg to maximize fertilization rates.</p>
+                        </div>
+                        <div class="w-12 h-12 bg-brand-gold text-white rounded-full flex items-center justify-center font-bold text-xl shadow-lg relative z-10 my-4 md:my-0 mx-auto">3</div>
+                        <div class="md:w-5/12 hidden md:block"></div>
+                    </div>
+
+                    <!-- Step 4 -->
+                    <div class="flex flex-col md:flex-row items-center justify-between">
+                        <div class="md:w-5/12 hidden md:block"></div>
+                        <div class="w-12 h-12 bg-brand-teal text-white rounded-full flex items-center justify-center font-bold text-xl shadow-lg relative z-10 my-4 md:my-0 mx-auto">4</div>
+                        <div class="md:w-5/12 text-center md:text-left mt-4 md:mt-0">
+                            <h3 class="text-xl font-serif text-brand-teal mb-2">4. Blastocyst Culture</h3>
+                            <p class="text-sm text-gray-500 leading-relaxed">The embryos develop in advanced time-lapse incubators for 5 days. Reaching the "Blastocyst" stage ensures we only transfer the strongest, most viable embryo.</p>
+                        </div>
+                    </div>
+
+                    <!-- Step 5 -->
+                    <div class="flex flex-col md:flex-row items-center justify-between">
+                        <div class="md:w-5/12 text-center md:text-right mb-4 md:mb-0">
+                            <h3 class="text-xl font-serif text-brand-teal mb-2">5. Embryo Transfer</h3>
+                            <p class="text-sm text-gray-500 leading-relaxed">A painless, non-surgical process similar to a pap smear. The best embryo is gently placed into the uterus. The "Two-Week Wait" begins before the pregnancy test.</p>
+                        </div>
+                        <div class="w-12 h-12 bg-brand-gold text-white rounded-full flex items-center justify-center font-bold text-xl shadow-lg relative z-10 my-4 md:my-0 mx-auto">5</div>
+                        <div class="md:w-5/12 hidden md:block"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. Our Edge (Clinical Authority) -->
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 text-center">
+            <span class="text-brand-gold font-bold uppercase tracking-widest text-xs mb-3 block">Why Choose Dr. Vedi Shah</span>
+            <h2 class="text-3xl md:text-4xl font-serif text-brand-teal mb-16">The Science of Higher Success Rates</h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+                <div class="p-8 border border-gray-100 rounded-sm hover:shadow-xl transition duration-300">
+                    <i class="fas fa-shield-virus text-4xl text-brand-teal mb-6"></i>
+                    <h3 class="text-xl font-serif text-brand-teal mb-4">Class 100 IVF Lab</h3>
+                    <p class="text-sm text-gray-500 leading-relaxed">
+                        Embryos are highly sensitive to air quality. Our laboratory utilizes advanced HEPA filtration to maintain a zero-toxin environment, drastically improving embryo survival.
+                    </p>
+                </div>
+                <div class="p-8 border border-gray-100 rounded-sm hover:shadow-xl transition duration-300">
+                    <i class="fas fa-dna text-4xl text-brand-teal mb-6"></i>
+                    <h3 class="text-xl font-serif text-brand-teal mb-4">PGT-A Genetic Testing</h3>
+                    <p class="text-sm text-gray-500 leading-relaxed">
+                        We offer Preimplantation Genetic Testing to screen embryos for chromosomal abnormalities before transfer, reducing miscarriage risk and increasing live birth rates.
+                    </p>
+                </div>
+                <div class="p-8 border border-gray-100 rounded-sm hover:shadow-xl transition duration-300">
+                    <i class="fas fa-bullseye text-4xl text-brand-teal mb-6"></i>
+                    <h3 class="text-xl font-serif text-brand-teal mb-4">Laser Assisted Hatching</h3>
+                    <p class="text-sm text-gray-500 leading-relaxed">
+                        For patients with advanced maternal age or previous failed cycles, we use a highly precise laser to help the embryo break out of its shell, aiding implantation in the uterus.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. Financial Hook & CTA -->
+    <section class="py-20 bg-brand-teal text-white">
+        <div class="max-w-5xl mx-auto px-4 text-center">
+            <h2 class="text-3xl md:text-4xl font-serif mb-6">Transparent Pricing & Financial Planning</h2>
+            <p class="text-brand-bgOffWhite/90 text-lg mb-10 leading-relaxed">
+                We believe financial stress shouldn't stand in the way of parenthood. Explore our transparent IVF packages and flexible 0% EMI financing options tailored for you.
+            </p>
+            <div class="flex flex-col sm:flex-row justify-center items-center gap-6">
+                <a href="index.html#resources" class="bg-brand-gold text-white px-8 py-4 rounded-sm font-bold uppercase tracking-widest text-xs hover:bg-brand-goldHover transition shadow-lg w-full sm:w-auto">
+                    Use IVF Cost Calculator
+                </a>
+                <a href="index.html#consultation" class="bg-transparent border border-white text-white px-8 py-4 rounded-sm font-bold uppercase tracking-widest text-xs hover:bg-white hover:text-brand-teal transition w-full sm:w-auto">
+                    Schedule Free Consultation
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 8. Footer (Shared) -->
+    <footer class="bg-brand-teal text-white pt-16 pb-8 border-t border-brand-tealLight">
+        <div class="max-w-7xl mx-auto px-4 grid grid-cols-1 md:grid-cols-4 gap-12 pb-12 mb-8 text-center md:text-left">
+            <!-- Brand -->
+            <div class="md:col-span-1">
+                <a href="index.html" class="text-2xl font-serif font-bold tracking-tight mb-6 block">
+                    Dr Vedi Shah's IVF<span class="text-brand-gold">.</span>
+                </a>
+                <p class="text-sm text-gray-300 mb-6 leading-relaxed">
+                    Elite fertility care combining world-class scientific advancement with unwavering emotional support.
+                </p>
+                <div class="flex justify-center md:justify-start space-x-4">
+                    <a href="#" class="w-10 h-10 bg-brand-tealLight rounded-full flex items-center justify-center hover:bg-brand-gold transition"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="w-10 h-10 bg-brand-tealLight rounded-full flex items-center justify-center hover:bg-brand-gold transition"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" class="w-10 h-10 bg-brand-tealLight rounded-full flex items-center justify-center hover:bg-brand-gold transition"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+
+            <!-- Quick Links -->
+            <div>
+                <h4 class="font-serif text-lg mb-6 text-brand-gold">Treatments</h4>
+                <ul class="space-y-3 text-sm text-gray-300">
+                    <li><a href="ivf-treatment.html" class="hover:text-white transition">In Vitro Fertilization (IVF)</a></li>
+                    <li><a href="ivf-treatment.html" class="hover:text-white transition">ICSI Procedure</a></li>
+                    <li><a href="index.html#treatments" class="hover:text-white transition">Egg Freezing</a></li>
+                    <li><a href="index.html#treatments" class="hover:text-white transition">Donor Programs</a></li>
+                    <li><a href="index.html#treatments" class="hover:text-white transition">PGT-A Genetic Testing</a></li>
+                </ul>
+            </div>
+
+            <!-- SEO Conditions Links -->
+            <div>
+                <h4 class="font-serif text-lg mb-6 text-brand-gold">Conditions We Treat</h4>
+                <ul class="space-y-3 text-sm text-gray-300">
+                    <li><a href="conditions.html#female-factors" class="hover:text-white transition">PCOS Fertility Treatment</a></li>
+                    <li><a href="conditions.html#female-factors" class="hover:text-white transition">Endometriosis IVF Success</a></li>
+                    <li><a href="conditions.html#male-factors" class="hover:text-white transition">Male Factor Infertility Options</a></li>
+                    <li><a href="conditions.html#female-factors" class="hover:text-white transition">Low AMH IVF</a></li>
+                </ul>
+            </div>
+
+            <!-- Contact -->
+            <div>
+                <h4 class="font-serif text-lg mb-6 text-brand-gold">Contact Us</h4>
+                <ul class="space-y-4 text-sm text-gray-300 flex flex-col items-center md:items-start">
+                    <li class="flex items-start text-left">
+                        <i class="fas fa-map-marker-alt mt-1 mr-3 text-brand-gold"></i>
+                        <span>[Clinic Full Address Placeholder], Ahmedabad, Gujarat</span>
+                    </li>
+                    <li class="flex items-center">
+                        <i class="fas fa-phone-alt mr-3 text-brand-gold"></i>
+                        <span>8888888888</span>
+                    </li>
+                    <li class="flex items-center">
+                        <i class="fas fa-envelope mr-3 text-brand-gold"></i>
+                        <span>info@drvedishahivf.com</span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="max-w-7xl mx-auto px-4 flex flex-col md:flex-row justify-between items-center text-xs text-gray-400">
+            <p class="mb-4 md:mb-0">&copy; 2026 Dr Vedi Shah's IVF Clinic. All rights reserved.</p>
+            <div class="flex space-x-6">
+                <a href="#" class="hover:text-white transition">Privacy Policy</a>
+                <a href="#" class="hover:text-white transition">Terms of Service</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Mobile Menu Script -->
+    <script>
+        function toggleMobileMenu() {
+            const menu = document.getElementById('mobile-menu');
+            const icon = document.getElementById('menu-icon');
+            
+            menu.classList.toggle('translate-x-full');
+            
+            // Prevent body scrolling when menu is open
+            if (menu.classList.contains('translate-x-full')) {
+                document.body.style.overflow = 'auto';
+                if(icon) {
+                    icon.classList.remove('fa-times');
+                    icon.classList.add('fa-bars');
+                }
+            } else {
+                document.body.style.overflow = 'hidden';
+                if(icon) {
+                    icon.classList.remove('fa-bars');
+                    icon.classList.add('fa-times');
+                }
+            }
+        }
+    </script>
+</body>
+</html>

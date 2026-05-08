@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Diagnostic & Operative Laparoscopy | Dr Vedi Shah's IVF Clinic</title>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            teal: '#1B4D4E',
+                            tealLight: '#2B7A7C',
+                            gold: '#D4AF37',
+                            goldHover: '#B5952F',
+                            bgOffWhite: '#F9FAFB'
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        html { scroll-behavior: smooth; }
+        .hero-bg {
+            background: linear-gradient(rgba(27, 77, 78, 0.85), rgba(27, 77, 78, 0.85)), url('https://images.unsplash.com/photo-1551076805-e1869033e561?auto=format&fit=crop&q=80&w=2000');
+            background-size: cover;
+            background-position: center;
+        }
+        /* Mobile Menu Transitions */
+        #mobile-menu {
+            transition: transform 0.3s ease-in-out;
+            transform: translateX(100%);
+        }
+        #mobile-menu.open {
+            transform: translateX(0);
+        }
+    </style>
+</head>
+<body class="font-sans text-gray-800 antialiased bg-white overflow-x-hidden">
+
+    <!-- 1. Top Bar / Utility -->
+    <div class="bg-brand-teal text-white text-xs md:text-sm py-2 px-4 border-b border-brand-tealLight hidden md:block">
+        <div class="max-w-7xl mx-auto flex justify-between items-center">
+            <div class="flex items-center space-x-6">
+                <a href="tel:8888888888" class="hover:text-brand-gold transition"><i class="fas fa-phone-alt mr-2"></i> 24/7 Helpline: 8888888888</a>
+                <a href="https://wa.me/9727867662" class="hover:text-green-400 transition"><i class="fab fa-whatsapp mr-2"></i> WhatsApp Us</a>
+            </div>
+            <div class="flex items-center space-x-6">
+                <a href="index.html#international" class="hover:text-brand-gold transition">International Patients</a>
+                <div class="border-l border-brand-tealLight h-4"></div>
+                <div class="group relative cursor-pointer hover:text-brand-gold transition">
+                    <i class="fas fa-globe mr-1"></i> EN <i class="fas fa-chevron-down text-xs ml-1"></i>
+                </div>
+                <div class="border-l border-brand-tealLight h-4"></div>
+                <a href="index.html#portal" class="bg-brand-gold text-brand-teal font-semibold px-4 py-1 rounded-full hover:bg-white transition">Patient Portal</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- 2. Header / Main Navigation -->
+    <header class="bg-white sticky top-0 z-50 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 py-4 flex justify-between items-center">
+            <!-- Logo -->
+            <a href="index.html" class="text-xl md:text-2xl font-serif text-brand-teal font-bold tracking-tight">
+                Dr Vedi Shah's IVF<span class="text-brand-gold">.</span>
+            </a>
+
+            <!-- Desktop Nav -->
+            <nav class="hidden lg:flex space-x-8 font-medium text-sm text-gray-600">
+                <a href="index.html" class="hover:text-brand-teal transition">Home</a>
+                <a href="founder.html" class="hover:text-brand-teal transition">About Us</a>
+                <a href="conditions.html" class="hover:text-brand-teal transition">Conditions</a>
+                
+                <div class="relative group">
+                    <button class="text-brand-teal border-b-2 border-brand-gold pb-1 font-semibold flex items-center focus:outline-none">
+                        Treatments <i class="fas fa-chevron-down text-[10px] ml-1"></i>
+                    </button>
+                    <div class="absolute hidden group-hover:block bg-white shadow-xl mt-2 w-56 rounded-sm border border-gray-100 py-2 z-50">
+                        <a href="ivf-treatment.html" class="block px-4 py-2 text-sm hover:bg-brand-bgOffWhite hover:text-brand-gold">IVF & ICSI</a>
+                        <a href="donor-programs.html" class="block px-4 py-2 text-sm hover:bg-brand-bgOffWhite hover:text-brand-gold">Donor Programs</a>
+                        <a href="advanced-preservation.html" class="block px-4 py-2 text-sm hover:bg-brand-bgOffWhite hover:text-brand-gold">Advanced Preservation</a>
+                        <a href="laparoscopy.html" class="block px-4 py-2 text-sm text-brand-gold font-bold bg-brand-bgOffWhite">Laparoscopy</a>
+                        <a href="pgta-testing.html" class="block px-4 py-2 text-sm hover:bg-brand-bgOffWhite hover:text-brand-gold">PGT-A Testing</a>
+                    </div>
+                </div>
+
+                <a href="success-stories.html" class="hover:text-brand-teal transition">Success Stories</a>
+                <a href="resources.html" class="hover:text-brand-teal transition">Resources</a>
+                <a href="locations.html" class="hover:text-brand-teal transition">Locations</a>
+            </nav>
+
+            <!-- CTA & Mobile Toggle -->
+            <div class="flex items-center">
+                <a href="contact.html" class="hidden md:inline-block bg-brand-teal text-white px-6 py-2.5 rounded-sm hover:bg-brand-tealLight transition shadow-md">Book Consultation</a>
+                <button class="ml-4 lg:hidden text-brand-teal text-2xl focus:outline-none p-2" onclick="toggleMobileMenu()">
+                    <i class="fas fa-bars" id="menu-icon"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Navigation Overlay -->
+    <div id="mobile-menu" class="fixed inset-0 z-[60] bg-brand-teal text-white lg:hidden flex flex-col p-8 overflow-y-auto translate-x-full">
+        <div class="flex justify-between items-center mb-12 border-b border-white/20 pb-4">
+            <span class="text-2xl font-serif font-bold tracking-tight">Menu</span>
+            <button onclick="toggleMobileMenu()" class="text-white text-3xl focus:outline-none p-2">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <nav class="flex flex-col space-y-6 text-xl font-serif">
+            <a href="index.html" class="hover:text-brand-gold transition border-b border-brand-tealLight pb-2">Home</a>
+            <a href="founder.html" class="hover:text-brand-gold transition border-b border-brand-tealLight pb-2">About Us</a>
+            <a href="conditions.html" class="hover:text-brand-gold transition border-b border-brand-tealLight pb-2">Conditions</a>
+            
+            <div class="border-b border-brand-tealLight pb-2">
+                <button onclick="document.getElementById('mobile-treatments-menu').classList.toggle('hidden')" class="w-full flex justify-between items-center text-brand-gold font-bold focus:outline-none">
+                    <span>Treatments</span>
+                    <i class="fas fa-chevron-down text-sm"></i>
+                </button>
+                <div id="mobile-treatments-menu" class="hidden flex-col space-y-4 mt-4 pl-4 text-lg border-l-2 border-brand-tealLight">
+                    <a href="ivf-treatment.html" class="hover:text-brand-gold transition">IVF & ICSI</a>
+                    <a href="donor-programs.html" class="hover:text-brand-gold transition">Donor Programs</a>
+                    <a href="advanced-preservation.html" class="hover:text-brand-gold transition">Advanced Preservation</a>
+                    <a href="laparoscopy.html" class="text-brand-gold font-bold">Laparoscopy</a>
+                    <a href="pgta-testing.html" class="hover:text-brand-gold transition">PGT-A Testing</a>
+                </div>
+            </div>
+
+            <a href="success-stories.html" class="hover:text-brand-gold transition border-b border-brand-tealLight pb-2">Success Stories</a>
+            <a href="resources.html" class="hover:text-brand-gold transition border-b border-brand-tealLight pb-2">Resources</a>
+            <a href="locations.html" class="hover:text-brand-gold transition border-b border-brand-tealLight pb-2">Locations</a>
+        </nav>
+        <div class="mt-auto flex flex-col space-y-4 pt-8">
+            <a href="contact.html" class="block w-full bg-brand-gold text-white text-center py-4 rounded-sm font-bold uppercase tracking-widest text-sm shadow-lg">Book Appointment</a>
+            <a href="tel:8888888888" class="block w-full border border-white text-center py-4 rounded-sm font-bold uppercase tracking-widest text-sm">Call 24/7 Helpline</a>
+        </div>
+    </div>
+
+    <!-- 3. Hero Section -->
+    <section class="hero-bg py-20 md:py-28 text-white text-center">
+        <div class="max-w-4xl mx-auto px-4">
+            <nav class="text-[10px] md:text-xs uppercase tracking-widest text-brand-gold mb-6 font-semibold">
+                <a href="index.html" class="hover:text-white transition">Home</a> <span class="mx-2 text-white/50">/</span> <span class="text-white">Treatments</span> <span class="mx-2 text-white/50">/</span> <span class="text-brand-gold">Laparoscopy</span>
+            </nav>
+            <h1 class="text-4xl md:text-6xl font-serif mb-6 leading-tight">Diagnostic & Operative Laparoscopy</h1>
+            <p class="text-lg md:text-xl text-white/90 leading-relaxed max-w-2xl mx-auto italic font-light">
+                Precision Diagnostics. Rapid Recovery. Clear Answers to Unexplained Infertility.
+            </p>
+        </div>
+    </section>
+
+    <!-- 4. Definition & Custom Illustration -->
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="flex flex-col lg:flex-row gap-16 items-center">
+                <!-- What is Laparoscopy? -->
+                <div class="w-full lg:w-1/2">
+                    <h2 class="text-3xl font-serif text-brand-teal mb-6">What is "Keyhole" Surgery?</h2>
+                    <p class="text-gray-600 text-lg leading-relaxed mb-6">
+                        Laparoscopy and Hysteroscopy are minimally invasive surgical procedures that allow us to look directly inside the pelvic cavity and uterus. Using a high-definition, fiber-optic camera inserted through a tiny incision (usually near the navel), we can diagnose and often instantly treat structural barriers to pregnancy.
+                    </p>
+                    <p class="text-gray-600 text-lg leading-relaxed mb-8">
+                        Unlike traditional open surgery, laparoscopy is performed as a <strong>day-care procedure</strong>, meaning you can return to the comfort of your home on the very same day, with minimal scarring and significantly less discomfort.
+                    </p>
+                    
+                    <a href="index.html#consultation" class="inline-block border-2 border-brand-teal text-brand-teal px-8 py-3 rounded-sm font-semibold hover:bg-brand-teal hover:text-white transition">
+                        Consult Our Surgical Experts
+                    </a>
+                </div>
+
+                <!-- Custom SVG Medical Illustration -->
+                <div class="w-full lg:w-1/2">
+                    <div class="bg-brand-bgOffWhite p-10 md:p-16 rounded-sm border border-gray-100 flex flex-col items-center justify-center text-center shadow-sm">
+                        <svg viewBox="0 0 400 300" class="w-full h-auto max-w-md mx-auto" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <!-- Background Circular Focus -->
+                            <circle cx="200" cy="150" r="100" class="stroke-brand-teal/10" stroke-width="2"/>
+                            <circle cx="200" cy="150" r="80" class="stroke-brand-teal/20" stroke-width="2" stroke-dasharray="8 8"/>
+                            
+                            <!-- Stylized Uterus/Pelvic Cavity -->
+                            <path d="M140 140C140 120 170 110 200 110C230 110 260 120 260 140C260 180 210 210 200 210C190 210 140 180 140 140Z" class="fill-brand-teal/5 stroke-brand-teal/40" stroke-width="3"/>
+                            <path d="M140 140C120 130 90 140 90 140" class="stroke-brand-teal/40" stroke-width="3" stroke-linecap="round"/>
+                            <path d="M260 140C280 130 310 140 310 140" class="stroke-brand-teal/40" stroke-width="3" stroke-linecap="round"/>
+                            
+                            <!-- Laparoscope Tool (The 'Keyhole' Camera) -->
+                            <line x1="60" y1="50" x2="185" y2="135" class="stroke-brand-gold" stroke-width="5" stroke-linecap="round"/>
+                            <!-- Light beam -->
+                            <path d="M185 135 L170 180 L230 170 Z" class="fill-brand-gold/20"/>
+                            <!-- Scope Lens/Handle -->
+                            <circle cx="188" cy="137" r="4" class="fill-brand-gold"/>
+                            <rect x="50" y="40" width="20" height="30" rx="3" transform="rotate(-34 60 55)" class="fill-brand-teal"/>
+                            <circle cx="55" cy="45" r="8" class="fill-brand-tealLight"/>
+                        </svg>
+                        <h4 class="font-bold text-brand-teal uppercase tracking-widest text-sm mt-4 mb-2">High-Definition Diagnostics</h4>
+                        <p class="text-xs text-gray-500 leading-relaxed italic">Fiber-optic visualization allows for micro-precision without major incisions.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. Who is it for? (Self-Identification) -->
+    <section class="py-20 bg-brand-bgOffWhite">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="text-center mb-16">
+                <span class="text-brand-gold font-bold uppercase tracking-widest text-xs mb-3 block">Indications</span>
+                <h2 class="text-3xl md:text-4xl font-serif text-brand-teal mb-4">When is Laparoscopy Recommended?</h2>
+                <p class="text-gray-500 max-w-2xl mx-auto">This procedure is highly effective for patients who have experienced unexplained infertility or suspect structural issues.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="bg-white p-8 rounded-sm shadow-sm border-t-4 border-brand-teal text-center">
+                    <i class="fas fa-ribbon text-3xl text-brand-gold mb-4"></i>
+                    <h3 class="text-lg font-serif text-brand-teal mb-3 font-semibold">Endometriosis</h3>
+                    <p class="text-sm text-gray-500">Visualizing and removing endometrial tissue implants that cause pain and hinder conception.</p>
+                </div>
+                <div class="bg-white p-8 rounded-sm shadow-sm border-t-4 border-brand-teal text-center">
+                    <i class="fas fa-circle-notch text-3xl text-brand-gold mb-4"></i>
+                    <h3 class="text-lg font-serif text-brand-teal mb-3 font-semibold">Uterine Fibroids</h3>
+                    <p class="text-sm text-gray-500">Detecting and extracting myomas or polyps that may distort the uterine cavity and block implantation.</p>
+                </div>
+                <div class="bg-white p-8 rounded-sm shadow-sm border-t-4 border-brand-teal text-center">
+                    <i class="fas fa-project-diagram text-3xl text-brand-gold mb-4"></i>
+                    <h3 class="text-lg font-serif text-brand-teal mb-3 font-semibold">Blocked Tubes</h3>
+                    <p class="text-sm text-gray-500">Identifying tubal blockages (hydrosalpinx) or pelvic adhesions to determine if natural conception or IVF is the best route.</p>
+                </div>
+                <div class="bg-white p-8 rounded-sm shadow-sm border-t-4 border-brand-teal text-center">
+                    <i class="fas fa-question-circle text-3xl text-brand-gold mb-4"></i>
+                    <h3 class="text-lg font-serif text-brand-teal mb-3 font-semibold">Unexplained Issues</h3>
+                    <p class="text-sm text-gray-500">When standard tests come back normal, direct visualization often uncovers hidden issues preventing pregnancy.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. The Surgical Journey (Timeline) -->
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-serif text-brand-teal mb-4">The Procedure: Step-by-Step</h2>
+                <p class="text-gray-500 max-w-2xl mx-auto">A seamless, comfortable process designed to get you back to your life—and your fertility journey—as quickly as possible.</p>
+            </div>
+
+            <div class="relative">
+                <!-- Vertical Line (Desktop only) -->
+                <div class="hidden md:block absolute left-1/2 top-0 bottom-0 w-0.5 bg-brand-gold/30 -translate-x-1/2"></div>
+
+                <div class="space-y-12 relative z-10">
+                    <!-- Step 1 -->
+                    <div class="flex flex-col md:flex-row items-center justify-between">
+                        <div class="md:w-5/12 text-center md:text-right mb-4 md:mb-0">
+                            <h3 class="text-xl font-serif text-brand-teal mb-2">1. Pre-Op Preparation</h3>
+                            <p class="text-sm text-gray-500 leading-relaxed">You will undergo a standard fitness-for-surgery check. You will be asked to fast for a few hours before arriving at our state-of-the-art clinic.</p>
+                        </div>
+                        <div class="w-12 h-12 bg-white border-2 border-brand-gold text-brand-teal rounded-full flex items-center justify-center font-bold text-xl shadow-md relative z-10 my-4 md:my-0 mx-auto"><i class="fas fa-clipboard-list"></i></div>
+                        <div class="md:w-5/12 hidden md:block"></div>
+                    </div>
+
+                    <!-- Step 2 -->
+                    <div class="flex flex-col md:flex-row items-center justify-between">
+                        <div class="md:w-5/12 hidden md:block"></div>
+                        <div class="w-12 h-12 bg-brand-teal text-white rounded-full flex items-center justify-center font-bold text-xl shadow-lg relative z-10 my-4 md:my-0 mx-auto"><i class="fas fa-procedures"></i></div>
+                        <div class="md:w-5/12 text-center md:text-left mt-4 md:mt-0">
+                            <h3 class="text-xl font-serif text-brand-teal mb-2">2. The Surgery</h3>
+                            <p class="text-sm text-gray-500 leading-relaxed">Performed under general anesthesia so you feel no pain. Dr. Shah makes a tiny 5-10mm incision near the navel to insert the laparoscope and diagnose/treat the issue. The process usually takes 30 to 60 minutes.</p>
+                        </div>
+                    </div>
+
+                    <!-- Step 3 -->
+                    <div class="flex flex-col md:flex-row items-center justify-between">
+                        <div class="md:w-5/12 text-center md:text-right mb-4 md:mb-0">
+                            <h3 class="text-xl font-serif text-brand-teal mb-2">3. Day-Care Recovery</h3>
+                            <p class="text-sm text-gray-500 leading-relaxed">You will wake up in our comfortable recovery suite. Because the incisions are so small, most patients are safely discharged to return home within 4 to 6 hours.</p>
+                        </div>
+                        <div class="w-12 h-12 bg-white border-2 border-brand-gold text-brand-teal rounded-full flex items-center justify-center font-bold text-xl shadow-md relative z-10 my-4 md:my-0 mx-auto"><i class="fas fa-home"></i></div>
+                        <div class="md:w-5/12 hidden md:block"></div>
+                    </div>
+
+                    <!-- Step 4 -->
+                    <div class="flex flex-col md:flex-row items-center justify-between">
+                        <div class="md:w-5/12 hidden md:block"></div>
+                        <div class="w-12 h-12 bg-brand-teal text-white rounded-full flex items-center justify-center font-bold text-xl shadow-lg relative z-10 my-4 md:my-0 mx-auto"><i class="fas fa-walking"></i></div>
+                        <div class="md:w-5/12 text-center md:text-left mt-4 md:mt-0">
+                            <h3 class="text-xl font-serif text-brand-teal mb-2">4. Back to Normal</h3>
+                            <p class="text-sm text-gray-500 leading-relaxed">You can typically resume light daily activities within 24 to 48 hours. Dr. Shah will review the HD surgical footage with you during your follow-up to plan your next fertility steps.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. Our Edge / Sticky Footer CTA Prep -->
+    <section class="py-20 bg-brand-teal text-white">
+        <div class="max-w-5xl mx-auto px-4 text-center">
+            <h2 class="text-3xl md:text-4xl font-serif mb-6">Why Trust Us for Your Surgery?</h2>
+            <p class="text-brand-bgOffWhite/90 text-lg mb-10 leading-relaxed max-w-3xl mx-auto">
+                Fertility surgery requires an incredibly delicate touch to preserve ovarian reserve and uterine health. Dr. Vedi Shah's extensive experience ensures that diagnostics enhance, rather than harm, your future fertility.
+            </p>
+            <div class="flex flex-col sm:flex-row justify-center items-center gap-6">
+                <a href="index.html#consultation" class="bg-brand-gold text-white px-8 py-4 rounded-sm font-bold uppercase tracking-widest text-xs hover:bg-brand-goldHover transition shadow-lg w-full sm:w-auto">
+                    Schedule Your Evaluation
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 8. Footer (Shared) -->
+    <footer class="bg-brand-teal text-white pt-16 pb-8 border-t border-brand-tealLight">
+        <div class="max-w-7xl mx-auto px-4 grid grid-cols-1 md:grid-cols-4 gap-12 pb-12 mb-8 text-center md:text-left">
+            <!-- Brand -->
+            <div class="md:col-span-1">
+                <a href="index.html" class="text-2xl font-serif font-bold tracking-tight mb-6 block">
+                    Dr Vedi Shah's IVF<span class="text-brand-gold">.</span>
+                </a>
+                <p class="text-sm text-gray-300 mb-6 leading-relaxed">
+                    Elite fertility care combining world-class scientific advancement with unwavering emotional support.
+                </p>
+                <div class="flex justify-center md:justify-start space-x-4">
+                    <a href="#" class="w-10 h-10 bg-brand-tealLight rounded-full flex items-center justify-center hover:bg-brand-gold transition"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="w-10 h-10 bg-brand-tealLight rounded-full flex items-center justify-center hover:bg-brand-gold transition"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" class="w-10 h-10 bg-brand-tealLight rounded-full flex items-center justify-center hover:bg-brand-gold transition"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+
+            <!-- Quick Links -->
+            <div>
+                <h4 class="font-serif text-lg mb-6 text-brand-gold">Treatments</h4>
+                <ul class="space-y-3 text-sm text-gray-300">
+                    <li><a href="ivf-treatment.html" class="hover:text-white transition">In Vitro Fertilization (IVF)</a></li>
+                    <li><a href="ivf-treatment.html" class="hover:text-white transition">ICSI Procedure</a></li>
+                    <li><a href="index.html#treatments" class="hover:text-white transition">Egg Freezing</a></li>
+                    <li><a href="index.html#treatments" class="hover:text-white transition">Donor Programs</a></li>
+                    <li><a href="laparoscopy.html" class="hover:text-white transition text-brand-gold">Laparoscopy</a></li>
+                </ul>
+            </div>
+
+            <!-- SEO Conditions Links -->
+            <div>
+                <h4 class="font-serif text-lg mb-6 text-brand-gold">Conditions We Treat</h4>
+                <ul class="space-y-3 text-sm text-gray-300">
+                    <li><a href="conditions.html#female-factors" class="hover:text-white transition">PCOS Fertility Treatment</a></li>
+                    <li><a href="conditions.html#female-factors" class="hover:text-white transition">Endometriosis IVF Success</a></li>
+                    <li><a href="conditions.html#male-factors" class="hover:text-white transition">Male Factor Infertility Options</a></li>
+                    <li><a href="conditions.html#female-factors" class="hover:text-white transition">Low AMH IVF</a></li>
+                </ul>
+            </div>
+
+            <!-- Contact -->
+            <div>
+                <h4 class="font-serif text-lg mb-6 text-brand-gold">Contact Us</h4>
+                <ul class="space-y-4 text-sm text-gray-300 flex flex-col items-center md:items-start">
+                    <li class="flex items-start text-left">
+                        <i class="fas fa-map-marker-alt mt-1 mr-3 text-brand-gold"></i>
+                        <span>[Clinic Full Address Placeholder], Ahmedabad, Gujarat</span>
+                    </li>
+                    <li class="flex items-center">
+                        <i class="fas fa-phone-alt mr-3 text-brand-gold"></i>
+                        <span>8888888888</span>
+                    </li>
+                    <li class="flex items-center">
+                        <i class="fas fa-envelope mr-3 text-brand-gold"></i>
+                        <span>info@drvedishahivf.com</span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="max-w-7xl mx-auto px-4 flex flex-col md:flex-row justify-between items-center text-xs text-gray-400">
+            <p class="mb-4 md:mb-0">&copy; 2026 Dr Vedi Shah's IVF Clinic. All rights reserved.</p>
+            <div class="flex space-x-6">
+                <a href="#" class="hover:text-white transition">Privacy Policy</a>
+                <a href="#" class="hover:text-white transition">Terms of Service</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Mobile Menu Script -->
+    <script>
+        function toggleMobileMenu() {
+            const menu = document.getElementById('mobile-menu');
+            const icon = document.getElementById('menu-icon');
+            
+            menu.classList.toggle('translate-x-full');
+            
+            // Prevent body scrolling when menu is open
+            if (menu.classList.contains('translate-x-full')) {
+                document.body.style.overflow = 'auto';
+                if(icon) {
+                    icon.classList.remove('fa-times');
+                    icon.classList.add('fa-bars');
+                }
+            } else {
+                document.body.style.overflow = 'hidden';
+                if(icon) {
+                    icon.classList.remove('fa-bars');
+                    icon.classList.add('fa-times');
+                }
+            }
+        }
+    </script>
+</body>
+</html>

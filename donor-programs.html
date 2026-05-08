@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Donor Programs | Dr Vedi Shah's IVF Clinic</title>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            teal: '#1B4D4E',
+                            tealLight: '#2B7A7C',
+                            gold: '#D4AF37',
+                            goldHover: '#B5952F',
+                            bgOffWhite: '#F9FAFB'
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        html { scroll-behavior: smooth; }
+        .donor-hero {
+            background: linear-gradient(rgba(27, 77, 78, 0.8), rgba(27, 77, 78, 0.8)), url('https://images.unsplash.com/photo-1581056344415-0dab69f88375?auto=format&fit=crop&q=80&w=2000');
+            background-size: cover;
+            background-position: center;
+        }
+    </style>
+</head>
+<body class="font-sans text-gray-800 antialiased bg-white">
+
+    <!-- 1. Top Bar / Utility -->
+    <div class="bg-brand-teal text-white text-xs md:text-sm py-2 px-4 border-b border-brand-tealLight hidden md:block">
+        <div class="max-w-7xl mx-auto flex justify-between items-center">
+            <div class="flex items-center space-x-6">
+                <a href="tel:8888888888" class="hover:text-brand-gold transition"><i class="fas fa-phone-alt mr-2"></i> 24/7 Helpline: 8888888888</a>
+                <a href="https://wa.me/9727867662" class="hover:text-green-400 transition"><i class="fab fa-whatsapp mr-2"></i> WhatsApp Us</a>
+            </div>
+            <div class="flex items-center space-x-6">
+                <a href="#" class="hover:text-brand-gold transition">International Patients</a>
+                <div class="border-l border-brand-tealLight h-4"></div>
+                <a href="index.html#consultation" class="bg-brand-gold text-brand-teal font-semibold px-4 py-1 rounded-full hover:bg-white transition text-xs">Patient Portal</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- 2. Header -->
+    <header class="bg-white sticky top-0 z-50 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 py-4 flex justify-between items-center">
+            <a href="index.html" class="text-2xl font-serif text-brand-teal font-bold tracking-tight">
+                Dr Vedi Shah's IVF<span class="text-brand-gold">.</span>
+            </a>
+            <nav class="hidden lg:flex space-x-8 font-medium text-sm text-gray-600">
+                <a href="index.html" class="hover:text-brand-teal transition">Home</a>
+                <a href="founder.html" class="hover:text-brand-teal transition">About Us</a>
+                <a href="conditions.html" class="hover:text-brand-teal transition">Conditions</a>
+                <div class="relative group">
+                    <button class="text-brand-teal border-b-2 border-brand-gold pb-1 font-semibold flex items-center focus:outline-none">
+                        Treatments <i class="fas fa-chevron-down text-[10px] ml-1"></i>
+                    </button>
+                    <div class="absolute hidden group-hover:block bg-white shadow-xl mt-2 w-56 rounded-sm border border-gray-100 py-2 z-50">
+                        <a href="ivf-treatment.html" class="block px-4 py-2 text-sm hover:bg-brand-bgOffWhite hover:text-brand-gold">IVF & ICSI</a>
+                        <a href="donor-programs.html" class="block px-4 py-2 text-sm text-brand-gold font-bold bg-brand-bgOffWhite">Donor Programs</a>
+                        <a href="advanced-preservation.html" class="block px-4 py-2 text-sm hover:bg-brand-bgOffWhite hover:text-brand-gold">Advanced Preservation</a>
+                        <a href="laparoscopy.html" class="block px-4 py-2 text-sm hover:bg-brand-bgOffWhite hover:text-brand-gold">Laparoscopy</a>
+                        <a href="pgta-testing.html" class="block px-4 py-2 text-sm hover:bg-brand-bgOffWhite hover:text-brand-gold">PGT-A Testing</a>
+                    </div>
+                </div>
+                <a href="success-stories.html" class="hover:text-brand-teal transition">Success Stories</a>
+                <a href="resources.html" class="hover:text-brand-teal transition">Resources</a>
+                <a href="locations.html" class="hover:text-brand-teal transition">Locations</a>
+            </nav>
+            <div class="flex items-center">
+                <a href="contact.html" class="hidden md:inline-block bg-brand-teal text-white px-6 py-2.5 rounded-sm hover:bg-brand-tealLight transition shadow-md text-sm">Book Consultation</a>
+                <button onclick="toggleMobileMenu()" class="ml-4 lg:hidden text-brand-teal text-2xl p-2"><i class="fas fa-bars" id="menu-icon"></i></button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Navigation Overlay -->
+    <div id="mobile-menu" class="fixed inset-0 z-[60] bg-brand-teal text-white lg:hidden flex flex-col p-8 overflow-y-auto translate-x-full">
+        <div class="flex justify-between items-center mb-12 border-b border-white/20 pb-4">
+            <span class="text-2xl font-serif font-bold tracking-tight">Menu</span>
+            <button onclick="toggleMobileMenu()" class="text-white text-3xl focus:outline-none p-2">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <nav class="flex flex-col space-y-6 text-xl font-serif">
+            <a href="index.html" class="hover:text-brand-gold transition border-b border-brand-tealLight pb-2">Home</a>
+            <a href="founder.html" class="hover:text-brand-gold transition border-b border-brand-tealLight pb-2">About Us</a>
+            <a href="conditions.html" class="hover:text-brand-gold transition border-b border-brand-tealLight pb-2">Conditions</a>
+            
+            <div class="border-b border-brand-tealLight pb-2">
+                <button onclick="document.getElementById('mobile-treatments-menu').classList.toggle('hidden')" class="w-full flex justify-between items-center text-brand-gold font-bold focus:outline-none">
+                    <span>Treatments</span>
+                    <i class="fas fa-chevron-down text-sm"></i>
+                </button>
+                <div id="mobile-treatments-menu" class="hidden flex-col space-y-4 mt-4 pl-4 text-lg border-l-2 border-brand-tealLight">
+                    <a href="ivf-treatment.html" class="hover:text-brand-gold transition">IVF & ICSI</a>
+                    <a href="donor-programs.html" class="text-brand-gold font-bold">Donor Programs</a>
+                    <a href="advanced-preservation.html" class="hover:text-brand-gold transition">Advanced Preservation</a>
+                    <a href="laparoscopy.html" class="hover:text-brand-gold transition">Laparoscopy</a>
+                    <a href="pgta-testing.html" class="hover:text-brand-gold transition">PGT-A Testing</a>
+                </div>
+            </div>
+
+            <a href="success-stories.html" class="hover:text-brand-gold transition border-b border-brand-tealLight pb-2">Success Stories</a>
+            <a href="resources.html" class="hover:text-brand-gold transition border-b border-brand-tealLight pb-2">Resources</a>
+            <a href="locations.html" class="hover:text-brand-gold transition border-b border-brand-tealLight pb-2">Locations</a>
+        </nav>
+        <div class="mt-auto flex flex-col space-y-4 pt-8">
+            <a href="contact.html" class="block w-full bg-brand-gold text-white text-center py-4 rounded-sm font-bold uppercase tracking-widest text-sm shadow-lg">Book Appointment</a>
+            <a href="tel:8888888888" class="block w-full border border-white text-center py-4 rounded-sm font-bold uppercase tracking-widest text-sm">Call 24/7 Helpline</a>
+        </div>
+    </div>
+
+    <!-- 3. Hero Section -->
+    <section class="donor-hero py-24 text-white">
+        <div class="max-w-7xl mx-auto px-4">
+            <nav class="text-xs uppercase tracking-widest text-brand-gold mb-4 font-semibold">
+                <a href="index.html">Home</a> <span class="mx-2 text-white/50">/</span> Donor Programs
+            </nav>
+            <h1 class="text-4xl md:text-6xl font-serif mb-6 leading-tight max-w-3xl">Gifting Life: Donor Programs</h1>
+            <p class="text-lg md:text-xl text-white/80 max-w-2xl leading-relaxed">
+                When biological barriers seem insurmountable, our ethical and confidential donor programs provide a bridge to your dream of parenthood.
+            </p>
+        </div>
+    </section>
+
+    <!-- 4. Program Types -->
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+                <!-- Egg Donation -->
+                <div class="p-8 border border-gray-100 rounded-sm bg-brand-bgOffWhite hover:border-brand-gold transition duration-500 shadow-sm">
+                    <div class="w-12 h-12 bg-brand-teal text-brand-gold rounded-full flex items-center justify-center mb-6 text-xl">
+                        <i class="fas fa-egg"></i>
+                    </div>
+                    <h3 class="text-2xl font-serif text-brand-teal mb-4">Egg Donation</h3>
+                    <p class="text-gray-600 text-sm leading-relaxed mb-6">
+                        For women with low ovarian reserve or poor egg quality. We source from healthy, rigorously screened donors under strict ethical guidelines.
+                    </p>
+                    <ul class="text-xs text-gray-500 space-y-2 mb-8">
+                        <li class="flex items-center"><i class="fas fa-check text-brand-gold mr-2"></i> Comprehensive Genetic Screening</li>
+                        <li class="flex items-center"><i class="fas fa-check text-brand-gold mr-2"></i> Complete Confidentiality</li>
+                    </ul>
+                </div>
+
+                <!-- Sperm Donation -->
+                <div class="p-8 border border-gray-100 rounded-sm bg-brand-bgOffWhite hover:border-brand-gold transition duration-500 shadow-sm">
+                    <div class="w-12 h-12 bg-brand-teal text-brand-gold rounded-full flex items-center justify-center mb-6 text-xl">
+                        <i class="fas fa-mars"></i>
+                    </div>
+                    <h3 class="text-2xl font-serif text-brand-teal mb-4">Sperm Donation</h3>
+                    <p class="text-gray-600 text-sm leading-relaxed mb-6">
+                        Essential for severe male factor infertility (Azoospermia) or single parents-to-be. Access to high-quality, verified donor profiles.
+                    </p>
+                    <ul class="text-xs text-gray-500 space-y-2 mb-8">
+                        <li class="flex items-center"><i class="fas fa-check text-brand-gold mr-2"></i> Stringent Health Clearances</li>
+                        <li class="flex items-center"><i class="fas fa-check text-brand-gold mr-2"></i> Profiles Matched to Your Preferences</li>
+                    </ul>
+                </div>
+
+                <!-- Embryo Donation -->
+                <div class="p-8 border border-gray-100 rounded-sm bg-brand-bgOffWhite hover:border-brand-gold transition duration-500 shadow-sm">
+                    <div class="w-12 h-12 bg-brand-teal text-brand-gold rounded-full flex items-center justify-center mb-6 text-xl">
+                        <i class="fas fa-dna"></i>
+                    </div>
+                    <h3 class="text-2xl font-serif text-brand-teal mb-4">Embryo Donation</h3>
+                    <p class="text-gray-600 text-sm leading-relaxed mb-6">
+                        A path where both egg and sperm are donated. This is often the most cost-effective solution for couples with combined infertility factors.
+                    </p>
+                    <ul class="text-xs text-gray-500 space-y-2 mb-8">
+                        <li class="flex items-center"><i class="fas fa-check text-brand-gold mr-2"></i> Proven Implantation Protocols</li>
+                        <li class="flex items-center"><i class="fas fa-check text-brand-gold mr-2"></i> High Success Rate with Vitrified Embryos</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. Ethics and Screening -->
+    <section class="py-24 bg-brand-teal text-white">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="flex flex-col lg:flex-row gap-16 items-center">
+                <div class="w-full lg:w-1/2">
+                    <h2 class="text-3xl md:text-4xl font-serif mb-6 leading-snug">The Dr. Vedi Shah Protocol: <span class="text-brand-gold">Uncompromising Quality</span></h2>
+                    <p class="text-white/70 mb-8 leading-relaxed">
+                        Donor selection is the most critical step in this journey. In Ahmedabad, we go beyond basic requirements to ensure our donors are physically, genetically, and psychologically prepared to give this gift.
+                    </p>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                        <div class="bg-brand-tealLight p-6 rounded-sm">
+                            <h4 class="font-bold text-brand-gold mb-2 italic">Genetic Testing</h4>
+                            <p class="text-xs text-white/60">Screening for hundreds of recessive conditions to minimize hereditary risks.</p>
+                        </div>
+                        <div class="bg-brand-tealLight p-6 rounded-sm">
+                            <h4 class="font-bold text-brand-gold mb-2 italic">Psychological Evaluation</h4>
+                            <p class="text-xs text-white/60">Ensuring donors fully understand and are comfortable with the process.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="w-full lg:w-1/2">
+                    <img src="https://images.unsplash.com/photo-1576091160550-2173dad99961?auto=format&fit=crop&q=80&w=800" alt="Laboratory Care" class="rounded-sm shadow-2xl grayscale hover:grayscale-0 transition duration-1000 border-4 border-brand-tealLight">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. FAQ Section -->
+    <section class="py-24 bg-white">
+        <div class="max-w-3xl mx-auto px-4">
+            <h2 class="text-3xl font-serif text-brand-teal mb-12 text-center">Common Questions</h2>
+            <div class="space-y-6">
+                <div class="border-b border-gray-100 pb-6">
+                    <h4 class="font-bold text-brand-teal mb-2">Is the donor identity disclosed?</h4>
+                    <p class="text-sm text-gray-500">No. In accordance with local regulations and ethical standards, all donor programs are strictly confidential (anonymous) to protect all parties involved.</p>
+                </div>
+                <div class="border-b border-gray-100 pb-6">
+                    <h4 class="font-bold text-brand-teal mb-2">Can we choose donor characteristics?</h4>
+                    <p class="text-sm text-gray-500">Yes. You can select donors based on physical characteristics, educational background, and blood group compatibility.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. Footer -->
+    <footer class="bg-brand-teal text-white pt-16 pb-8 border-t border-brand-tealLight">
+        <div class="max-w-7xl mx-auto px-4 grid grid-cols-1 md:grid-cols-4 gap-12 pb-12 border-b border-brand-tealLight mb-8">
+            <div>
+                <a href="index.html" class="text-2xl font-serif font-bold tracking-tight mb-6 block">
+                    Dr Vedi Shah's IVF<span class="text-brand-gold">.</span>
+                </a>
+                <p class="text-sm text-gray-300 mb-6 leading-relaxed">Elite fertility care combining world-class scientific advancement with unwavering emotional support.</p>
+            </div>
+            <div>
+                <h4 class="font-serif text-lg mb-6 text-brand-gold">Treatments</h4>
+                <ul class="space-y-3 text-sm text-gray-300">
+                    <li><a href="ivf-treatment.html" class="hover:text-white transition">IVF & ICSI</a></li>
+                    <li><a href="donor-programs.html" class="hover:text-white transition">Donor Programs</a></li>
+                    <li><a href="advanced-preservation.html" class="hover:text-white transition">Advanced Preservation</a></li>
+                    <li><a href="laparoscopy.html" class="hover:text-white transition">Laparoscopy</a></li>
+                    <li><a href="pgta-testing.html" class="hover:text-white transition">PGT-A Testing</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="font-serif text-lg mb-6 text-brand-gold">Conditions We Treat</h4>
+                <ul class="space-y-3 text-sm text-gray-300">
+                    <li><a href="conditions.html#female-factors" class="hover:text-white transition">PCOS Fertility Treatment</a></li>
+                    <li><a href="conditions.html#female-factors" class="hover:text-white transition">Endometriosis IVF Success</a></li>
+                    <li><a href="conditions.html#male-factors" class="hover:text-white transition">Male Factor Infertility</a></li>
+                    <li><a href="conditions.html#female-factors" class="hover:text-white transition">Low AMH IVF</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="font-serif text-lg mb-6 text-brand-gold">Contact Us</h4>
+                <ul class="space-y-4 text-sm text-gray-300 flex flex-col items-center md:items-start">
+                    <li class="flex items-start text-left"><i class="fas fa-map-marker-alt mt-1 mr-3 text-brand-gold"></i><span>[Clinic Full Address], Ahmedabad, Gujarat</span></li>
+                    <li class="flex items-center"><i class="fas fa-phone-alt mr-3 text-brand-gold"></i><span>8888888888</span></li>
+                    <li class="flex items-center"><i class="fas fa-envelope mr-3 text-brand-gold"></i><span>info@drvedishahivf.com</span></li>
+                </ul>
+            </div>
+        </div>
+        <div class="max-w-7xl mx-auto px-4 flex flex-col md:flex-row justify-between items-center text-xs text-gray-400">
+            <p>&copy; 2026 Dr Vedi Shah's IVF Clinic. All rights reserved.</p>
+            <div class="flex space-x-6 mt-4 md:mt-0">
+                <a href="#" class="hover:text-white transition">Privacy Policy</a>
+                <a href="#" class="hover:text-white transition">Terms of Service</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        function toggleMobileMenu() {
+            const menu = document.getElementById('mobile-menu');
+            const icon = document.getElementById('menu-icon');
+            menu.classList.toggle('translate-x-full');
+            if (menu.classList.contains('translate-x-full')) {
+                document.body.style.overflow = 'auto';
+                if(icon) { icon.classList.remove('fa-times'); icon.classList.add('fa-bars'); }
+            } else {
+                document.body.style.overflow = 'hidden';
+                if(icon) { icon.classList.remove('fa-bars'); icon.classList.add('fa-times'); }
+            }
+        }
+    </script>
+</body>
+</html>
